@@ -167,6 +167,10 @@ async function bootstrap(u) {
       seasonScript.src = './dark-gold-live.js?v=1';
       seasonScript.onerror = () => setStatus('Не удалось загрузить сезон «Тёмное золото».',true);
       document.body.appendChild(seasonScript);
+      const faberScript = document.createElement('script');
+      faberScript.src = './faber-seasons.js?v=1';
+      faberScript.onerror = () => setStatus('Не удалось загрузить раздел Фабера.',true);
+      document.body.appendChild(faberScript);
     };
     document.body.appendChild(appScript);
   } catch (err) {
