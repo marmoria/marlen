@@ -41,6 +41,9 @@ function photoLocations(payload) {
     for (const item of group) if (item && typeof item.src === 'string') items.push([item, 'src']);
   }
   for (const item of payload.wardrobe || []) if (item && typeof item.photo === 'string') items.push([item, 'photo']);
+  for (const chapter of Object.values(payload.seasonLiving || {})) if (chapter && Array.isArray(chapter.entries)) {
+    for (const item of chapter.entries) if (item && typeof item.photo === 'string') items.push([item, 'photo']);
+  }
   return items;
 }
 async function hydrateMedia(payload) {
@@ -159,6 +162,12 @@ async function bootstrap(u) {
     const appScript = document.createElement('script');
     appScript.src = './full-v31.js';
     appScript.onerror = () => setStatus('Не удалось загрузить интерфейс Марлен.',true);
+    appScript.onload = () => {
+      const seasonScript = document.createElement('script');
+      seasonScript.src = './dark-gold-live.js?v=1';
+      seasonScript.onerror = () => setStatus('Не удалось загрузить сезон «Тёмное золото».',true);
+      document.body.appendChild(seasonScript);
+    };
     document.body.appendChild(appScript);
   } catch (err) {
     errorAtGate('Не удалось прочитать личные данные: '+(err?.message || 'ошибка подключения'));
