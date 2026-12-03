@@ -76,7 +76,7 @@
     const key=data();
     root.innerHTML=`<div class="dg-cover"><div class="dg-intro"><span class="dg-kicker">Петербург · 1–20 декабря 2026 · Предзимье</span><h3>Тёмное<br><em>золото</em></h3><p>Графит зимнего неба. Хвоя, бордовый амариллис и едва заметный блеск потали. Праздник ещё только обещает себя.</p></div><div class="dg-art">${art}</div></div>
     <div class="dg-palettes" aria-label="Палитра сезона">${palette()}</div><p class="dg-footnote">Основной цвет — серый. Золото здесь только акцент.</p>
-    <div class="dg-tabs" role="tablist" aria-label="Разделы Тёмного золота">${[['atmosphere','Атмосфера'],['menu','Меню сезона'],['diary','Дневник']].map(([key,title])=>`<button type="button" role="tab" data-dg-tab="${key}" aria-selected="${active===key}" tabindex="${active===key?'0':'-1'}">${title}${key==='menu'&&data().wanted.length?' · '+data().wanted.length:''}${key==='diary'&&data().entries.length?' · '+data().entries.length:''}</button>`).join('')}</div>
+    <div class="dg-tabs" role="tablist" aria-label="Разделы Тёмного золота">${[['atmosphere','Атмосфера'],['menu','Меню сезона'],['diary','Дневник']].map(([key,title])=>`<button type="button" role="tab" data-dg-tab="${key}" aria-selected="${active===key}" tabindex="0">${title}${key==='menu'&&data().wanted.length?' · '+data().wanted.length:''}${key==='diary'&&data().entries.length?' · '+data().entries.length:''}</button>`).join('')}</div>
     <div role="tabpanel" aria-label="${active==='atmosphere'?'Атмосфера':active==='menu'?'Меню сезона':'Дневник'}">${active==='atmosphere'?atmosphereHTML():active==='menu'?menuHTML():diaryHTML()}</div>`;
   }
   root.addEventListener('click',async e=>{
