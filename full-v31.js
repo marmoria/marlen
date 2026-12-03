@@ -294,5 +294,16 @@ document.addEventListener('click',e=>{
 });
 
 $('today').textContent=new Date().toLocaleDateString('ru-RU',{timeZone:'Europe/Moscow',weekday:'long',day:'numeric',month:'long',year:'numeric'});
+
+window.MarlenSeasonBridge = Object.freeze({
+  getState: () => state,
+  save,
+  seasons: SEASONS,
+  archive: SEASON_ARCHIVE,
+  mediaURL: mediaSrc,
+  uploadImage: fileToPhoto,
+  toast,
+  show
+});
 save();render();
 })();

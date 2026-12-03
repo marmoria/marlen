@@ -1,0 +1,70 @@
+
+/* Marlen / Dark Gold 2026: editorial live season */
+#dg-focus{--pine:#52685c;--wine:#703a50;--gold:#b89a61;margin:0 0 27px;color:#26323b}
+#dg-focus *{box-sizing:border-box}
+.dg-cover{display:grid;grid-template-columns:1.04fr .96fr;min-height:355px;overflow:hidden;border:1px solid #c3b59e;border-radius:12px;background:linear-gradient(110deg,#303941,#424c52 62%,#373d40);color:#f4f0e8;box-shadow:0 17px 45px #29313b18}
+.dg-intro{padding:clamp(25px,4vw,49px);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+.dg-kicker{font:500 10px/1.6 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#e3c899}
+.dg-intro h3{font:normal clamp(42px,6vw,72px)/.98 Georgia,serif;color:#fff9f0;letter-spacing:-.035em;margin:14px 0 20px}
+.dg-intro h3 em{color:#d8bd8c}
+.dg-intro p{font:16px/1.65 Georgia,serif;color:#e9e8e1;max-width:410px;margin:0}
+.dg-art{position:relative;overflow:hidden;min-height:340px;background:#464b4c}
+.dg-art:before{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#343e45 0,transparent 19%),repeating-linear-gradient(15deg,#fff1 0 1px,transparent 1px 7px);mix-blend-mode:screen;opacity:.18;z-index:1;pointer-events:none}
+.dg-art svg{width:100%;height:100%;min-height:340px;position:absolute;inset:0;display:block}
+.dg-palettes{display:flex;align-items:center;gap:9px;flex-wrap:wrap;padding:16px 0 12px}
+.dg-color{display:flex;align-items:center;gap:7px;color:#596270;font-size:11px}
+.dg-color b{width:24px;height:24px;display:block;border:1px solid #0002;border-radius:3px}
+.dg-footnote{font-size:12px;color:#67717c;margin:0 0 22px}
+.dg-tabs{display:flex;gap:7px;border-bottom:1px solid #d4cec3;padding:0 0 12px;flex-wrap:wrap;margin:24px 0 22px}
+.dg-tabs button{font-size:13px;font-weight:600;color:#424d58;padding:12px 17px;border:1px solid #d5cabc;border-radius:999px;background:#faf7f0;cursor:pointer}
+.dg-tabs button[aria-selected='true']{color:#fff5e7;background:#283446;border-color:#283446}
+#dg-focus button:focus-visible,#dg-focus input:focus-visible,#dg-focus textarea:focus-visible{outline:3px solid #ab8b59;outline-offset:3px}
+.dg-section-head{display:flex;justify-content:space-between;gap:12px;margin:0 0 15px}
+.dg-section-head h3{font:normal 31px/1.2 Georgia,serif;color:#273344;margin:0}
+.dg-section-head p{margin:8px 0 0;font-size:13px;color:#65717c;line-height:1.6}
+.dg-panel{background:#fdfbf6;border:1px solid #ddd2c0;border-radius:10px;padding:22px;margin:14px 0;box-shadow:0 7px 22px #313e4a09}
+.dg-story{font:17px/1.72 Georgia,serif;color:#344354;max-width:880px}
+.dg-story strong{color:#7e594a}
+.dg-atmo-archive details{margin-top:15px}
+.dg-atmo-archive details summary{font-size:13px;cursor:pointer;color:#775c42}
+.dg-gallery .season-visual{border-top:0;margin:0;padding:0}
+.dg-gallery .gallery-grid{margin:14px 0}
+.dg-gallery .season-archive{display:none}
+.dg-gallery .image-controls{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.dg-menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dg-menu-card{background:#fdfaf4;border:1px solid #dcd0be;border-radius:10px;padding:20px;min-width:0}
+.dg-menu-card header{display:flex;gap:12px;align-items:start;margin-bottom:12px}
+.dg-menu-symbol{display:grid;place-items:center;background:#ece6da;color:#694955;border-radius:7px;width:38px;height:38px;font:25px Georgia,serif;flex:0 0 38px}
+.dg-menu-card h4{font:normal 23px Georgia,serif;color:#2d3947;margin:0}
+.dg-menu-card header p{font-size:12px;color:#6d7477;margin:4px 0 0;line-height:1.5}
+.dg-idea{display:flex;align-items:center;justify-content:space-between;gap:9px;padding:11px 0;border-bottom:1px solid #ebe4da}
+.dg-idea:last-child{border-bottom:0}
+.dg-idea span{font-size:13px;color:#384756;line-height:1.45}
+.dg-button{cursor:pointer;flex-shrink:0;border-radius:50px;border:1px solid #c6b393;background:#fffaf0;color:#57432e;padding:7px 11px;font-size:11px}
+.dg-button[aria-pressed='true']{background:#3f5c50;border-color:#3f5c50;color:#fff}
+.dg-link{border:0;background:none;color:#725036;text-decoration:underline;text-underline-offset:3px;font-size:12px;padding:4px 0;cursor:pointer}
+.dg-friends{background:#30413b;border:1px solid #536a5c;color:#f2eee5;padding:25px;border-radius:11px;margin:17px 0}
+.dg-friends h3{font:normal 30px Georgia,serif;margin:7px 0;color:#fff7e9}
+.dg-friends p{font-size:13px;line-height:1.65;color:#e7e9df}
+.dg-friends ul{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 20px;margin:16px 0;padding-left:17px}
+.dg-friends li{font-size:13px;line-height:1.6;color:#f4f0e9}
+.dg-friends .dg-button{background:#e6d9bd;color:#25372f;border:0}
+.dg-diary-form{display:grid;grid-template-columns:1fr auto;gap:12px;align-items:end}
+.dg-diary-form textarea{min-height:110px;resize:vertical;border:1px solid #cfc3b3;border-radius:7px;padding:13px;background:#fff;font-size:14px;line-height:1.5;width:100%}
+.dg-diary-form .dg-button{background:#694355;color:#fff;border-color:#694355;padding:11px 17px;font-size:13px}
+.dg-add-photo{display:inline-flex;align-items:center;gap:9px;color:#5b4d43;font-size:12px;cursor:pointer;margin-top:11px;flex-wrap:wrap}
+.dg-add-photo input{max-width:250px;font-size:11px}
+.dg-diary-card{display:grid;grid-template-columns:110px 1fr;gap:17px;padding:20px 0;border-bottom:1px solid #e5dace}
+.dg-diary-card:last-child{border-bottom:0}
+.dg-diary-date{color:#97774f;font:15px Georgia,serif}
+.dg-diary-card p{font-size:14px;line-height:1.65;color:#334152;white-space:pre-wrap;margin:0 0 10px}
+.dg-diary-card img{max-width:320px;max-height:300px;width:100%;border-radius:6px;object-fit:contain;display:block;margin-top:10px}
+.dg-status{font-size:12px;min-height:18px;color:#6c7b69;margin:9px 0}
+.dg-empty{color:#75808c;font-size:14px;font-style:italic;padding:17px 0}
+#dg-archive{margin-top:25px;border-top:1px solid #d8d0c5}
+#dg-archive>summary{cursor:pointer;list-style:none;font:normal 20px Georgia,serif;padding:20px 4px;color:#4c5865}
+#dg-archive>summary:after{content:'+';float:right;color:#9e8256}
+#dg-archive[open]>summary:after{content:'−'}
+#dg-archive #seasonsList{margin-top:8px}
+@media(max-width:760px){.dg-cover{grid-template-columns:1fr}.dg-art{min-height:255px;order:-1}.dg-art svg{min-height:255px}.dg-intro{padding:26px 22px 32px}.dg-intro h3{font-size:49px}.dg-intro p{font-size:15px}.dg-menu-grid,.dg-friends ul{grid-template-columns:1fr}.dg-diary-form{grid-template-columns:1fr}.dg-diary-card{grid-template-columns:1fr;gap:3px}.dg-tabs button{padding:10px 12px;font-size:12px}.dg-panel{padding:16px}}
+@media(prefers-reduced-motion:reduce){.dg-tabs button{transition:none}}
